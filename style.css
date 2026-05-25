@@ -1,0 +1,99 @@
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:Poppins,sans-serif;
+  background:#0d0d0d;
+  color:white;
+}
+
+/* NAVBAR */
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+}
+
+nav ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+  position:relative;
+}
+
+nav ul li a:hover{
+  color:#00ffe0;
+}
+
+/* GARIS ANIMASI */
+
+nav ul li a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:2px;
+  background:#00ffe0;
+  transition:0.3s;
+}
+
+nav ul li a:hover::after{
+  width:100%;
+}
+
+/* SECTION */
+
+section{
+  padding:60px 10%;
+}
+
+/* HOME */
+
+.hero{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:
+  radial-gradient(circle,#00ffe022,transparent);
+}
+
+/* ABOUT */
+
+.about{
+  background:#131313;
+}
+
+/* SKILLS */
+
+.skills{
+  background:#101010;
+}
+
+/* PROJECTS */
+
+.projects{
+  background:#151515;
+}
+
+/* CONTACT */
+
+.contact{
+  background:#0f0f0f;
+}
